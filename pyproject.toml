@@ -1,0 +1,14 @@
+[project]
+name = "403-bypass-training-lab"
+version = "1.0.0"
+description = "Disposable intentionally vulnerable 403 bypass training lab"
+requires-python = ">=3.12"
+dependencies = [
+    "flask",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py",
+    "workers-runtime-sdk",
+]
